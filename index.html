@@ -3,50 +3,50 @@
     <head>
         <meta charset="UTF-8" />
         <title>Sameliuk A.S. IA-31</title>
-        <meta name="keywords" content="HTML5, programming, frontend" />
-        <meta
-            name="description"
-            content="Example of web-page about a student"
-        />
+        <link rel="stylesheet" href="style.css" />
     </head>
     <body>
-        <h2>Sameliuk Anastasiia Sergiinva</h2>
-        <p>I was born on March 12, 2006, in Cherkasy.</p>
-        <p>
+        <h2 id="heading1">Sameliuk Anastasiia Sergiinva</h2>
+        <p id="para1">I was born on March 12, 2006, in Cherkasy.</p>
+        <p id="para2">
             I studied in gymnasium 9 in Cherkasy, but now I am a 3rd year
             student at Kyiv Polytechnic Institute, majoring in 126 (Information
             Systems and Technologies)
         </p>
-        <h3>My hobby</h3>
+        <h3 id="heading2">My hobby</h3>
         <ul>
-            <li>Programming</li>
-            <li>Art</li>
-            <li>Reading books</li>
-            <li>Sport</li>
+            <li id="li1">Programming</li>
+            <li id="li2">Art</li>
+            <li id="li3">Reading books</li>
+            <li id="li4">Sport</li>
         </ul>
-        <h3>My favourutes books</h3>
+        <h3 id="heading3">My favourute books</h3>
         <ol>
-            <li>"The choice", Edith Eger</li>
-            <li>"Anxious people", Frederik Backman</li>
-            <li>"The Witches of Vardo", Anya Begerman</li>
+            <li id="ol1">"The choice", Edith Eger</li>
+            <li id="ol2">"Anxious people", Frederik Backman</li>
+            <li id="ol3">"The Witches of Vardo", Anya Begerman</li>
         </ol>
-        <h3>My favourite city</h3>
-        <p>
+        <h3 id="heading4">My favourite city</h3>
+        <p id="para3">
             Prague is one of the most beautiful cities I have ever visited. It
             is famous for its stunning medieval architecture, narrow cobblestone
-            streets, and the magical atmosphere of the Old Town. The Charles
-            Bridge, with its historic statues, offers a wonderful view of the
-            Vltava River, while Prague Castle impresses with its size and
-            history. Walking through the city, you can feel a mix of old
-            traditions and modern life. Prague is a place that leaves
-            unforgettable memories and makes you want to return again.
+            streets, and the magical atmosphere of the Old Town.
         </p>
-        <a href="https://www.prague.eu/en" target="_blank">
-            <img
-                src="https://i.pinimg.com/1200x/5d/34/4d/5d344d9fae7653cb1dab89a13e6d54e5.jpg"
-                alt="View of Prague"
-                width="600"
-            />
-        </a>
+
+        <img
+            id="prague-img"
+            src="https://i.pinimg.com/1200x/5d/34/4d/5d344d9fae7653cb1dab89a13e6d54e5.jpg"
+            alt="View of Prague"
+            width="600"
+        />
+
+        <div class="buttons">
+            <button id="add">Додати</button>
+            <button id="increase">Збільшити</button>
+            <button id="decrease">Зменшити</button>
+            <button id="remove">Видалити</button>
+        </div>
+
+        <script src="script.js"></script>
     </body>
 </html>
